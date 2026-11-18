@@ -166,6 +166,9 @@ releases, the wheel zooms and the middle button turns the camera. In the native 
 
 ## Credits and licences
 
+This project's own code is under the [MIT License](LICENSE); [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+lists what comes from other projects.
+
 - [XenonRecomp](https://github.com/hedge-dev/XenonRecomp) and
   [XenosRecomp](https://github.com/hedge-dev/XenosRecomp) (hedge-dev).
 - [Xenia Canary](https://github.com/xenia-canary/xenia-canary) (BSD 3-Clause): its graphics
